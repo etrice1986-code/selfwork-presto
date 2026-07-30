@@ -1,0 +1,647 @@
+
+
+*{
+    font-family: "Lato", sans-serif;
+    
+}
+
+h1, h2, h3, h4, .h1, .h2, .h3, .h4{
+
+    font-family: "Orbitron", sans-serif;
+
+}
+
+:root{
+    --yelow:rgb(255,252,31);
+    --black:rgb(23,23,23);
+    --red:rgb(228, 32,43);
+}
+
+.bg-yelow{
+    background-color: var(--yelow);
+}
+
+.bg-black{
+    background-color: var(--black);
+}
+
+.bg-red{
+    background-color: var(--red);
+}
+
+.text-yelow{
+    color: var(--yelow);
+}
+
+.text-black{
+    color: var(--black);
+}
+
+.text-red{
+    color: var(--red);
+}
+
+body{
+    background-color: var(--black);
+    color: var(--yelow);
+}
+
+
+/*Navbar*/
+
+.navbar{
+    height: 140px;
+    transition: 0.5s;
+}
+.nav-link{
+    color: var(--yelow);
+}
+
+.nav-link:hover{
+    color:white !important;
+    text-shadow: 2px 2px 5px var(--red), -2px -2px 5px var(--red);
+}
+
+.logo{
+    width: 50px;
+}
+.logo2{
+    width: 100px;
+    transition: 0.5s;
+}
+
+
+.header{
+    background-image:linear-gradient(rgba(0,0,0), transparent, rgba(0,0,0) ) ,url(https://img.magnific.com/foto-gratuito/sfondo-di-iperspazio-3d-con-effetto-tunnel-di-curvatura_1048-12526.jpg)  ;
+
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+/*Buttons*/
+.btn-custom{
+    color: var(--yelow);
+    background-color: var(--black);
+    border: 2px solid var(--yelow);
+    border-radius: 50px;
+    margin:0px 15px ;
+    padding: 20px 30px;
+    transition: 0.5s;
+}
+
+.btn-custom:hover{
+    color: var(--black);
+    background-color: var(--yelow);
+    transform: scale(1.1);
+
+}
+
+/* Btn appear*/
+
+/* Animation di apparizione*/
+.btn-appear {
+    opacity: 0;
+    transform: translateY(20px);
+    animation: appear 0.8s ease forwards;
+}
+
+/* Animation keyframes */
+@keyframes appear {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* la scala fra button */
+.btn-appear:nth-child(1) {
+    animation-delay: 0.2s;
+}
+
+.btn-appear:nth-child(2) {
+    animation-delay: 0.4s;
+}
+
+
+/*positioned*/
+.positioned{
+   position: relative;
+   top: -150px;
+}
+
+.col-custom{
+    padding: 10px;
+    border: 2px solid var(--black);
+    cursor: pointer;
+    transition: 0.5s;
+    color: var(--black);
+}
+
+.col-custom:hover{
+    transform: scale(1.1);
+    background-color: var(--black);
+    color: var(--red);
+    border:2px solid var(--red);
+
+}
+
+@media screen and (max-width: 600px) {
+    .positioned{
+        position: static;
+    }
+    
+}
+
+/*Numeri incrementali*/
+.number{
+    font-size: 50px;
+    font-weight: 900;
+}
+
+/* Swiper*/
+.swiper{
+    height: 600px;
+    
+}
+
+.card-review{
+    height: 250px;
+    width: 500px;
+    border: 2px solid var(--yelow);
+    border-radius: 20px;
+}
+
+.swiper-slide{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+
+/*PAGINA AUNNUNCI */
+
+/* Accordion */
+.accordion-item,.accordion-button{
+    background-color: var(--black);
+    color: var(--yelow);
+}
+
+.accordion-button:not(.collapsed){
+    color: var(--red);
+    background-color: var(--black);
+    box-shadow: none;
+}
+
+.accordion-button:focus{
+    box-shadow: none;
+}
+
+/* Card*/
+.card-custom{
+    
+    width: 30%;
+    border: 2px solid var(--yelow);
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+    margin-bottom: 20px;
+    cursor: pointer;
+}
+
+.card-custom img {
+    width: 100%;            
+    height: 180px;          
+    object-fit: cover;      
+    border-radius: 20px 20px 0 0; 
+    margin-bottom: 15px;    
+    display: block;         
+}
+
+ 
+
+.card-custom {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    
+    
+}
+
+.card-custom:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 25px rgba(0,0,0,0.2);
+    background-color: var(--black);
+    color: var(--red);
+    border: 2px solid var(--red);
+    transform: translateY(-8px);
+    box-shadow: 0 0 20px rgba(0, 150, 255, 0.6);
+    transition: 0.5s;
+}
+
+/* Overflow*/
+.card-custom {
+    position: relative;
+    overflow: hidden;
+}
+
+.card-custom::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.2);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.card-custom:hover::after {
+    opacity: 1;
+}
+
+
+
+/*ci siamo*/
+.circle{
+    height:300px;
+    width: 300px;
+    border-radius: 50%;
+    border: 2px solid var(--yelow);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+
+}
+
+/* Opener*/
+.opener{
+    height: 75px;
+    width: 75px;
+    border-radius: 50%;
+    border: 2px solid var(--yelow);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    z-index: 2;
+    background-color: var(--black);
+    cursor: pointer;
+    transition: 0.5s;
+    
+
+}
+
+.moved{
+    height: 75px;
+    width: 75px;
+    border-radius: 50%;
+    border: 2px solid var(--red);
+    background-color: red;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    transition: 0.5s;
+    cursor: pointer;
+    background-position: center;
+    background-size: 100%;
+    transition: transform 0.6s ease, background-size 0.3s ease;
+}
+
+.moved:hover {
+    transform: scale(1.15);
+    cursor: pointer;
+}
+.moved:hover {
+    box-shadow: 0 0 15px rgba(255, 255, 255, 0.6);
+}
+
+
+
+/*card*/
+.flipcard{
+    height: 400px;
+    width: 250px;
+    /* border: 2px solid var(--yelow);
+    border-radius: 20px;
+    background-image: url(./image.png);
+    background-position: center;
+    background-size: 100%;
+    background-repeat: no-repeat; */
+    transition: 0.5s;
+    
+    
+}
+
+
+
+.flipcard:hover > .inner{
+ transform: rotatey(180deg);
+
+}
+
+.inner{
+    height: 100%;
+    width: 100%;
+    border: 2px solid var(--yelow);
+    border-radius: 20px;
+    position: relative;
+    transition: 0.5s;
+    transform-style: preserve-3d;
+    perspective: 1200px;
+}
+
+.inner-face{
+    height: 396px;
+    width: 246px;
+    background-image: url(./media/image1.png);
+    background-position: center;
+    background-size: 100%;
+    background-repeat: no-repeat; 
+    position: absolute;
+    backface-visibility: hidden;
+    transition: transform 0.8s ease;
+    background-size: cover;
+    transform: rotateY(0deg);  
+}
+.inner-face {
+    overflow: hidden;
+    border-radius: 20px;
+}
+
+
+
+.inner-back{
+    height: 400px;
+    width: 250px;
+    position: absolute;
+    backface-visibility: hidden;
+    transform: rotatey(180deg);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+    transition: transform 0.8s ease;
+    transform: rotateY(180deg);
+}
+
+.inner-back p {
+    opacity: 0;
+    transform: translateY(10px);
+    transition: 0.5s ease;
+}
+
+.inner:hover .inner-back p {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+
+.inner:hover {
+    transform: rotateY(180deg) scale(1.05);
+    box-shadow: 0 0 20px var(--yelow);
+}
+
+.vh-75{
+    height: 75vh;
+}
+
+/* Desktop : 3 cards par ligne */
+.card-custom {
+    width: 30%;
+}
+
+/* Tablette : 2 cards par ligne */
+@media (max-width: 992px) {
+    .card-custom {
+        width: 45%;
+    }
+}
+
+/* Mobile : 1 card par ligne */
+@media (max-width: 576px) {
+    .card-custom {
+        width: 90%;
+    }
+}
+
+/* hero section*/
+.hero-aboutus {
+    height: 50vh;
+    background: url('./media/aboutus5.png') center/cover no-repeat;
+    color: white;
+}
+.hero-aboutus h1,
+.hero-aboutus p {
+    color: var(--yelow);
+}
+
+
+/*  footer*/
+.neon-footer {
+    background-color: var(--black);
+    border-top: 2px solid var(--yelow);
+    color: white;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Titre néon */
+.footer-title {
+    color: var(--yelow);
+    font-weight: bold;
+    letter-spacing: 2px;
+    text-shadow: 0 0 10px var(--yelow),
+                 0 0 20px var(--yelow),
+                 0 0 40px var(--yelow);
+}
+
+/* Texte */
+.footer-desc {
+    color: var(--yelow);
+    font-size: 0.95rem;
+}
+
+/* Liens néon */
+.footer-links a {
+    color: var(--yelow);
+    margin: 0 10px;
+    text-decoration: none;
+    transition: 0.3s ease;
+    text-shadow: 0 0 5px var(--yelow);
+}
+
+.footer-links a:hover {
+    color: white;
+    text-shadow: 0 0 10px var(--yelow),
+                 0 0 20px var(--yelow),
+                 0 0 40px var(--yelow);
+}
+
+/* Copyright */
+.footer-copy {
+    font-size: 0.8rem;
+    color: #ccc;
+}
+
+/* Animation néon pulsé */
+@keyframes neonPulse {
+    0% {
+        text-shadow: 0 0 5px var(--yelow),
+                     0 0 10px var(--yelow);
+    }
+    50% {
+        text-shadow: 0 0 15px var(--yelow),
+                     0 0 30px var(--yelow),
+                     0 0 45px var(--yelow);
+    }
+    100% {
+        text-shadow: 0 0 5px var(--yelow),
+                     0 0 10px var(--yelow);
+    }
+}
+
+.footer-title {
+    animation: neonPulse 2s infinite;
+}
+
+/* footer social*/
+.footer-social {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.social-icon {
+    font-size: 1.8rem;
+    color: var(--yelow);
+    text-shadow: 0 0 10px var(--yelow),
+                 0 0 20px var(--yelow);
+    transition: 0.4s ease;
+    display: inline-block;
+}
+
+/* Animation rotation au hover */
+.social-icon:hover {
+    color: white;
+    text-shadow: 0 0 15px var(--yelow),
+                 0 0 30px var(--yelow),
+                 0 0 45px var(--yelow);
+    transform: rotate(360deg) scale(1.3);
+}
+
+/* Titre néon */
+.title-neon {
+    color: var(--yelow);
+    text-shadow: 0 0 10px var(--yelow),
+                 0 0 20px var(--yelow);
+    animation: neonPulse 2s infinite;
+}
+
+/* Animation pulsée */
+@keyframes neonPulse {
+    0% { text-shadow: 0 0 5px var(--yelow); }
+    50% { text-shadow: 0 0 20px var(--yelow); }
+    100% { text-shadow: 0 0 5px var(--yelow); }
+}
+
+/* Carte annonce */
+.annonce-card {
+    background-color: var(--black);
+    border: 2px solid var(--yelow);
+    border-radius: 15px;
+    padding: 20px;
+    text-align: center;
+    transition: 0.3s ease;
+}
+
+.annonce-card:hover {
+    box-shadow: 0 0 20px var(--yelow);
+    transform: scale(1.05);
+}
+
+/* Image annonce */
+.annonce-img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+    border: 2px solid var(--yelow);
+    transition: 0.3s ease;
+}
+
+.annonce-img:hover {
+    box-shadow: 0 0 20px var(--yelow);
+    transform: scale(1.05);
+}
+
+/* Titre annonce */
+.annonce-title {
+    color: var(--yelow);
+    margin-top: 10px;
+}
+
+/* Prix */
+.annonce-price {
+    color: white;
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+}
+
+/* Bouton néon */
+.btn-presto {
+    background-color: var(--black);
+    color: var(--yelow);
+    border: 2px solid var(--yelow);
+    padding: 10px 20px;
+    border-radius: 10px;
+    transition: 0.3s ease;
+    text-shadow: 0 0 5px var(--yelow);
+}
+
+.btn-presto:hover {
+    background-color: var(--yelow);
+    color: var(--black);
+    box-shadow: 0 0 15px var(--yelow);
+    transform: translateY(-3px);
+}
+
+/*new*/
+.badge-new {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background-color: #ff0033; /* rouge néon */
+    color: white;
+    padding: 6px 12px;
+    font-weight: bold;
+    border-radius: 6px;
+    box-shadow: 0 0 10px #ff0033;
+    animation: pulseNew 1.2s infinite ease-in-out;
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+}
+
+/* Animation néon */
+@keyframes pulseNew {
+    0% {
+        transform: scale(1);
+        box-shadow: 0 0 6px #ff0033;
+    }
+    50% {
+        transform: scale(1.15);
+        box-shadow: 0 0 20px #ff0033;
+    }
+    100% {
+        transform: scale(1);
+        box-shadow: 0 0 6px #ff0033;
+    }
+}
+
+/* Pour que le badge soit bien positionné */
+.card-custom {
+    position: relative;
+}
